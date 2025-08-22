@@ -1,0 +1,14 @@
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\bin\Debug\net8.0\OOP_Exam.exe
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\bin\Debug\net8.0\OOP_Exam.deps.json
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\bin\Debug\net8.0\OOP_Exam.runtimeconfig.json
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\bin\Debug\net8.0\OOP_Exam.dll
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\bin\Debug\net8.0\OOP_Exam.pdb
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.GeneratedMSBuildEditorConfig.editorconfig
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.AssemblyInfoInputs.cache
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.AssemblyInfo.cs
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.csproj.CoreCompileInputs.cache
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.dll
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\refint\OOP_Exam.dll
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.pdb
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\OOP_Exam.genruntimeconfig.cache
+E:\materials\Route\OOP\OOP_Exam\OOP\OOP_Exam\obj\Debug\net8.0\ref\OOP_Exam.dll
